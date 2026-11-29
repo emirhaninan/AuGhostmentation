@@ -77,13 +77,12 @@ When using multiple data loader workers, seed NumPy in each worker through `work
 ## Citation
 
 ```bibtex
-@inproceedings{
-anonymous2026aughostmentation,
-title={AuGhostmentation: The Eyes Never Stand Still{\textemdash}\${\textbackslash}textit\{Why Should {CNN}s?\}\$},
-author={Anonymous},
-booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
-year={2026},
-url={https://openreview.net/forum?id=UrYjjK6We7}
+@inproceedings{inan2026aughostmentation,
+  title     = {AuGhostmentation: The Eyes Never Stand Still---\textit{Why Should {CNN}s?}},
+  author    = {Inan, Emirhan and Arslan, {\c{S}}uayb {\c{S}}.},
+  booktitle = {Advances in Neural Information Processing Systems},
+  year      = {2026},
+  url       = {https://openreview.net/forum?id=UrYjjK6We7}
 }
 ```
 
