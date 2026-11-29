@@ -79,7 +79,7 @@ When using multiple data loader workers, seed NumPy in each worker through `work
 ```bibtex
 @inproceedings{inan2026aughostmentation,
   title     = {AuGhostmentation: The Eyes Never Stand Still---\textit{Why Should {CNN}s?}},
-  author    = {Inan, Emirhan and Arslan, {\c{S}}uayb {\c{S}}.},
+  author    = {Inan, Emirhan and Arslan, Suayb S.},
   booktitle = {Advances in Neural Information Processing Systems},
   year      = {2026},
   url       = {https://openreview.net/forum?id=UrYjjK6We7}
